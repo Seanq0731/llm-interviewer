@@ -2,7 +2,7 @@
 
 A text-based research prototype for MINI Module A interview administration. An LLM extracts structured evidence from free-text answers; Python validates the evidence and controls interview order, skip rules, item codes, and internal scoring. Separate paths handle episode history, episode counts, safety review, and externally supplied O2 summaries.
 
-This private portfolio copy contains source code and entirely fictional offline examples. It contains no saved interviews, participant records, lab datasets, API credentials, historical model responses, or evaluation-result files. The examples demonstrate software behavior; they do not establish clinical validity or real-model accuracy. This prototype is not a clinical deployment.
+This portfolio copy contains source code and entirely fictional offline examples. It contains no saved interviews, participant records, lab datasets, API credentials, historical model responses, or evaluation-result files. The examples demonstrate software behavior; they do not establish clinical validity or real-model accuracy. This prototype is not a clinical deployment.
 
 ## Run the offline examples
 
@@ -73,4 +73,4 @@ Sean Qin identified this interviewer project as work he created with ChatGPT ass
 
 Two copied utilities had their fixed RIS project path replaced with the current source directory so the copy works locally; interview logic was preserved. See [docs/PORTFOLIO_PREPARATION.md](docs/PORTFOLIO_PREPARATION.md) for the exact changes and verification scope.
 
-The repository remains private. No open-source license is granted here. Public redistribution of lab-developed code and instrument wording requires the appropriate permissions and rights review before changing repository visibility.
+Published for portfolio review at Sean Qin's direction. No project-wide open-source license has been added. MINI instrument wording and other third-party materials retain their applicable rights; publishing this repository does not grant a license to those materials.
