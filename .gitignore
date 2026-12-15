@@ -1,0 +1,23 @@
+# Runtime interview records and private configuration never belong in this repo.
+results/
+output/
+offline_test_results/
+archive/
+tmp/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.zip
+*.json
+*.jsonl
+*.csv
+*.tsv
+*.log
+.DS_Store
+.vscode/
+*.sqlite*
